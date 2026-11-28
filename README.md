@@ -4,6 +4,8 @@
 
 **Discord-Bot-Entwickler · Java**
 
+[![Discord-Profil](https://img.shields.io/badge/proud999-Discord--Profil%20%C3%B6ffnen-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1227629147153764465)
+
 </div>
 
 ---
