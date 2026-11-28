@@ -2,22 +2,20 @@
 
 # Hey, ich bin co999 👋
 
-**Discord-Bot-Entwickler · Java · Betreiber der Cosmic-Comunity 🌌**
-
-[![Discord](https://img.shields.io/badge/Cosmic--Comunity-Discord%20beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cos-rp)
+**Discord-Bot-Entwickler · Java**
 
 </div>
 
 ---
 
-### 🚀 Woran ich arbeite
+### 🤖 Mein Discord-Bot
 
-**Cosmic** – ein eigener Discord-Bot für die Cosmic-Comunity, geschrieben in Java mit JDA und SQLite. Er läuft rund um die Uhr auf einem eigenen Linux-Server.
+Mein eigener Discord-Bot, geschrieben in Java mit JDA und SQLite – mit vielen Features in einem Bot. Er läuft rund um die Uhr auf einem eigenen Linux-Server.
 
 - 🎫 Ticket-System mit Abteilungen, Formular und Bewertung
 - 🛡️ Anti-Raid und Anti-Nuke mit automatischer Wiederherstellung gelöschter Kanäle und Rollen
 - ⭐ Level-System, Münzen & Shop, Giveaways, Umfragen, Events, Geburtstage
-- 📝 Bewerbungen, Vorschläge, Hall of Fame, Spiel-Updates
+- 📝 Bewerbungen, Vorschläge, Hall of Fame, Update-Posts
 - 💾 Tägliche Server-Backups und ein ausführliches Mod-Log
 - 🧩 Alle Nachrichten im neuen Discord-Design (Components V2)
 
@@ -32,6 +30,8 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 💬 Kontakt
+### 🌌 Cosmic Roleplay
 
-Am schnellsten erreichst du mich auf dem **[Cosmic-Discord](https://discord.gg/cos-rp)**.
+Der Discord-Link auf meinem Profil führt zu **Cosmic Roleplay** – das ist ein eigenes Projekt und hat mit meinem Bot nichts zu tun.
+
+[![Cosmic Roleplay](https://img.shields.io/badge/Cosmic%20Roleplay-Discord%20beitreten-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cos-rp)
