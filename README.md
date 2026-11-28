@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, ich bin co999 👋
+# Hey, ich bin proud99 👋
 
 **Discord-Bot-Entwickler · Java**
 
