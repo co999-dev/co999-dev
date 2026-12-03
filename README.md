@@ -73,7 +73,6 @@ public final class Proud999 {
 ### `> stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=co999-dev&show_icons=true&count_private=true&hide_border=true&bg_color=0d0d0d&title_color=e6e6e6&text_color=a8a8a8&icon_color=8c8c8c&locale=de" alt="Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=co999-dev&hide_border=true&background=0D0D0D&ring=8C8C8C&fire=E6E6E6&currStreakNum=E6E6E6&sideNums=E6E6E6&currStreakLabel=A8A8A8&sideLabels=A8A8A8&dates=6E6E6E&stroke=2B2B2B&locale=de" alt="Streak" />
 </p>
 
