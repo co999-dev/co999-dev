@@ -1,6 +1,6 @@
-<!-- Kopf -->
+<!-- Kopf: eigenes animiertes SVG (assets/header.svg) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:2b2b2b,100:5a5a5a&height=190&section=header&text=proud999.&fontSize=62&fontColor=e6e6e6&animation=fadeIn&fontAlignY=36&desc=Discord-Bots%20%C2%B7%20Java%20%C2%B7%20Nachtschicht&descAlignY=58&descSize=16" alt="proud999." />
+  <img src="assets/header.svg" width="100%" alt="proud999." />
 </p>
 
 <p align="center">
@@ -30,6 +30,12 @@ public final class Proud999 {
     boolean schlaeft() { return false; }
 }
 ```
+
+### `> ./start proud999-bot`
+
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="proud999-bot startet" />
+</p>
 
 ### `> cat proud999-bot/features.txt`
 

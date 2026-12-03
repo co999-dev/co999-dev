@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+  <style>
+    .t  { font: 500 17px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; fill: #cfcfcf; white-space: pre; }
+    .dim { fill: #6e6e6e; }
+    .ok  { fill: #7ee787; font-weight: 700; }
+    .hl  { fill: #ffffff; font-weight: 700; }
+    .warn{ fill: #ff2d55; font-weight: 700; }
+    .prompt { fill: #00e5ff; }
+    .line { opacity: 0; animation: show .25s ease-out forwards; }
+    @keyframes show { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: translateX(0); } }
+    .cmd { clip-path: inset(0 100% 0 0); animation: type 1.4s steps(22) .4s forwards; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    .cursor { fill: #e6e6e6; opacity: 0; animation: on 0s 5.4s forwards, blink 1s steps(1) 5.4s infinite; }
+    @keyframes on { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .bar  { fill: #2b2b2b; }
+    .fill { fill: #bdbdbd; transform: scaleX(0); transform-origin: 0 0; animation: grow 2.6s ease-in-out 1.9s forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+  </style>
+
+  <rect width="1000" height="380" rx="12" fill="#0b0b0b"/>
+  <rect width="999" height="379" x=".5" y=".5" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+  <rect width="1000" height="38" rx="12" fill="#161616"/>
+  <rect y="26" width="1000" height="12" fill="#161616"/>
+  <circle cx="24" cy="19" r="6.5" fill="#ff5f57"/>
+  <circle cx="46" cy="19" r="6.5" fill="#febc2e"/>
+  <circle cx="68" cy="19" r="6.5" fill="#28c840"/>
+  <text class="t dim" x="500" y="24" text-anchor="middle" font-size="14">proud999@vps: ~/proud999-bot</text>
+
+  <g class="cmd"><text class="t" x="24" y="72"><tspan class="prompt">proud999@vps</tspan><tspan class="dim">:~$ </tspan>./start proud999-bot</text></g>
+
+  <rect class="bar"  x="24" y="88" width="420" height="8" rx="4"/>
+  <rect class="fill" x="24" y="88" width="420" height="8" rx="4"/>
+  <text class="t dim line" x="460" y="97" font-size="14" style="animation-delay:4.5s">fertig geladen</text>
+
+  <text class="t line" x="24" y="128" style="animation-delay:2.0s"><tspan class="ok">[ ok ]</tspan> JDA 6.7.0 verbunden · Gateway bereit</text>
+  <text class="t line" x="24" y="156" style="animation-delay:2.35s"><tspan class="ok">[ ok ]</tspan> <tspan class="hl">40</tspan> Slash-Commands registriert</text>
+  <text class="t line" x="24" y="184" style="animation-delay:2.7s"><tspan class="ok">[ ok ]</tspan> Anti-Nuke scharf · gelöschte Kanäle &amp; Rollen kommen automatisch zurück</text>
+  <text class="t line" x="24" y="212" style="animation-delay:3.05s"><tspan class="ok">[ ok ]</tspan> Anti-Raid · Spam- &amp; Link-Filter aktiv</text>
+  <text class="t line" x="24" y="240" style="animation-delay:3.4s"><tspan class="ok">[ ok ]</tspan> Tickets: <tspan class="hl">6</tspan> Abteilungen online</text>
+  <text class="t line" x="24" y="268" style="animation-delay:3.75s"><tspan class="ok">[ ok ]</tspan> Backup geplant: Server + Datenbank, täglich</text>
+  <text class="t line" x="24" y="296" style="animation-delay:4.1s"><tspan class="ok">[ ok ]</tspan> Components V2 · jede Nachricht im neuen Discord-Design</text>
+  <text class="t line" x="24" y="324" style="animation-delay:4.6s"><tspan class="warn">[ !! ]</tspan> Schlaf-Modul nicht gefunden – wird ignoriert</text>
+
+  <text class="t line" x="24" y="358" style="animation-delay:5.1s"><tspan class="hl">›</tspan> proud999-bot läuft · uptime: <tspan class="hl">24/7</tspan></text>
+  <rect class="cursor" x="352" y="344" width="10" height="19"/>
+</svg>
