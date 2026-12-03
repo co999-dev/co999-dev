@@ -39,41 +39,16 @@ public final class Proud999 {
 
 ### `> cat proud999-bot/features.txt`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-**🛡️ Schutz**
-- Anti-Nuke mit **automatischer Wiederherstellung** gelöschter Kanäle, Kategorien & Rollen
-- Anti-Raid mit Lockdown, Spam- & Link-Filter
-- Verifizierung mit Rechenaufgabe
-
-**💾 Sicherheit**
-- Tägliches Backup von Server-Struktur **und** Datenbank
-- Ausführliches Mod-Log & Ticket-Verläufe
-
-</td>
-    <td width="50%" valign="top">
-
-**🎫 Community**
-- Ticket-System mit Abteilungen & Formularen
-- Bewerbungen, Vorschläge, Events, Umfragen
-- Level, Münzen & Shop, Giveaways, Hall of Fame
-
-**🧩 Technik**
-- Alle Nachrichten im neuen Discord-Design (Components V2)
-- Ein einziger Bot statt zehn verschiedener
-
-</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/features.svg" width="100%" alt="Schutz · Sicherheit · Community · Technik" />
+</p>
 
 <sub>🔒 Der Code liegt in einem privaten Repo.</sub>
 
 ### `> ls ~/werkzeuge`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,maven,sqlite,linux,ubuntu,git,github,powershell,js,discord&theme=dark" alt="Werkzeuge" />
+  <img src="assets/stack.svg" width="100%" alt="Java · JDA · SQLite · Maven · Linux · Git · Discord" />
 </p>
 
 ### `> stats`

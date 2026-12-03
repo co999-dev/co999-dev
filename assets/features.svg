@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .title { font-size: 19px; font-weight: 800; letter-spacing: 2px; }
+    .item  { font-size: 15px; fill: #c9c9c9; }
+    .arrow { font-weight: 800; }
+    .badge { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+    .num   { font-size: 12px; fill: #4a4a4a; font-weight: 700; }
+
+    .card { opacity: 0; animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+
+    .run { fill: none; stroke-width: 2; stroke-dasharray: 140 1220; animation: run 5s linear infinite; }
+    @keyframes run { to { stroke-dashoffset: -1360; } }
+
+    .pulse { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+
+    .li { opacity: 0; animation: fade .4s ease-out forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+  </style>
+  <defs>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 01 SCHUTZ -->
+  <g class="card" style="animation-delay:.1s">
+    <rect x="4" y="4" width="488" height="206" rx="14" fill="url(#cardbg)" stroke="#ffffff" stroke-opacity=".07"/>
+    <rect class="run" x="4" y="4" width="488" height="206" rx="14" stroke="#ff2d55"/>
+    <rect x="4" y="30" width="4" height="30" rx="2" fill="#ff2d55"/>
+    <text class="mono num" x="26" y="36">01</text>
+    <text class="mono title" x="26" y="58" fill="#ff2d55">SCHUTZ</text>
+    <rect x="336" y="26" width="138" height="24" rx="12" fill="#ff2d55" fill-opacity=".12" stroke="#ff2d55" stroke-opacity=".5"/>
+    <circle class="pulse" cx="352" cy="38" r="4" fill="#ff2d55"/>
+    <text class="mono badge" x="364" y="42" fill="#ff2d55">AUTO-RESTORE</text>
+    <g class="mono item">
+      <text class="li" x="26" y="96"  style="animation-delay:.6s"><tspan class="arrow" fill="#ff2d55">› </tspan>Anti-Nuke mit Auto-Wiederherstellung</text>
+      <text class="li" x="26" y="124" style="animation-delay:.75s"><tspan class="arrow" fill="#ff2d55">› </tspan>Anti-Raid mit automatischem Lockdown</text>
+      <text class="li" x="26" y="152" style="animation-delay:.9s"><tspan class="arrow" fill="#ff2d55">› </tspan>Spam- &amp; Link-Filter</text>
+      <text class="li" x="26" y="180" style="animation-delay:1.05s"><tspan class="arrow" fill="#ff2d55">› </tspan>Verifizierung per Rechenaufgabe</text>
+    </g>
+  </g>
+
+  <!-- 02 SICHERHEIT -->
+  <g class="card" style="animation-delay:.3s">
+    <rect x="508" y="4" width="488" height="206" rx="14" fill="url(#cardbg)" stroke="#ffffff" stroke-opacity=".07"/>
+    <rect class="run" x="508" y="4" width="488" height="206" rx="14" stroke="#00e5ff" style="animation-delay:-1.25s"/>
+    <rect x="508" y="30" width="4" height="30" rx="2" fill="#00e5ff"/>
+    <text class="mono num" x="530" y="36">02</text>
+    <text class="mono title" x="530" y="58" fill="#00e5ff">SICHERHEIT</text>
+    <rect x="874" y="26" width="104" height="24" rx="12" fill="#00e5ff" fill-opacity=".12" stroke="#00e5ff" stroke-opacity=".5"/>
+    <circle class="pulse" cx="890" cy="38" r="4" fill="#00e5ff"/>
+    <text class="mono badge" x="902" y="42" fill="#00e5ff">TÄGLICH</text>
+    <g class="mono item">
+      <text class="li" x="530" y="96"  style="animation-delay:.8s"><tspan class="arrow" fill="#00e5ff">› </tspan>Backup: Server-Struktur + Datenbank</text>
+      <text class="li" x="530" y="124" style="animation-delay:.95s"><tspan class="arrow" fill="#00e5ff">› </tspan>Zurückspielen mit einem Befehl</text>
+      <text class="li" x="530" y="152" style="animation-delay:1.1s"><tspan class="arrow" fill="#00e5ff">› </tspan>Ausführliches Mod-Log</text>
+      <text class="li" x="530" y="180" style="animation-delay:1.25s"><tspan class="arrow" fill="#00e5ff">› </tspan>Ticket-Verläufe als Datei</text>
+    </g>
+  </g>
+
+  <!-- 03 COMMUNITY -->
+  <g class="card" style="animation-delay:.5s">
+    <rect x="4" y="228" width="488" height="206" rx="14" fill="url(#cardbg)" stroke="#ffffff" stroke-opacity=".07"/>
+    <rect class="run" x="4" y="228" width="488" height="206" rx="14" stroke="#7ee787" style="animation-delay:-2.5s"/>
+    <rect x="4" y="254" width="4" height="30" rx="2" fill="#7ee787"/>
+    <text class="mono num" x="26" y="260">03</text>
+    <text class="mono title" x="26" y="282" fill="#7ee787">COMMUNITY</text>
+    <rect x="354" y="250" width="120" height="24" rx="12" fill="#7ee787" fill-opacity=".12" stroke="#7ee787" stroke-opacity=".5"/>
+    <circle class="pulse" cx="370" cy="262" r="4" fill="#7ee787"/>
+    <text class="mono badge" x="382" y="266" fill="#7ee787">40 BEFEHLE</text>
+    <g class="mono item">
+      <text class="li" x="26" y="320" style="animation-delay:1.0s"><tspan class="arrow" fill="#7ee787">› </tspan>Tickets: 6 Abteilungen mit Formular</text>
+      <text class="li" x="26" y="348" style="animation-delay:1.15s"><tspan class="arrow" fill="#7ee787">› </tspan>Bewerbungen, Vorschläge, Events</text>
+      <text class="li" x="26" y="376" style="animation-delay:1.3s"><tspan class="arrow" fill="#7ee787">› </tspan>Level, Münzen &amp; Shop, Giveaways</text>
+      <text class="li" x="26" y="404" style="animation-delay:1.45s"><tspan class="arrow" fill="#7ee787">› </tspan>Hall of Fame, Umfragen, Geburtstage</text>
+    </g>
+  </g>
+
+  <!-- 04 TECHNIK -->
+  <g class="card" style="animation-delay:.7s">
+    <rect x="508" y="228" width="488" height="206" rx="14" fill="url(#cardbg)" stroke="#ffffff" stroke-opacity=".07"/>
+    <rect class="run" x="508" y="228" width="488" height="206" rx="14" stroke="#e6e6e6" style="animation-delay:-3.75s"/>
+    <rect x="508" y="254" width="4" height="30" rx="2" fill="#e6e6e6"/>
+    <text class="mono num" x="530" y="260">04</text>
+    <text class="mono title" x="530" y="282" fill="#e6e6e6">TECHNIK</text>
+    <rect x="904" y="250" width="74" height="24" rx="12" fill="#e6e6e6" fill-opacity=".1" stroke="#e6e6e6" stroke-opacity=".45"/>
+    <circle class="pulse" cx="920" cy="262" r="4" fill="#7ee787"/>
+    <text class="mono badge" x="932" y="266" fill="#e6e6e6">24/7</text>
+    <g class="mono item">
+      <text class="li" x="530" y="320" style="animation-delay:1.2s"><tspan class="arrow" fill="#e6e6e6">› </tspan>Java · JDA 6.7 · SQLite · Maven</text>
+      <text class="li" x="530" y="348" style="animation-delay:1.35s"><tspan class="arrow" fill="#e6e6e6">› </tspan>Components V2 – neues Discord-Design</text>
+      <text class="li" x="530" y="376" style="animation-delay:1.5s"><tspan class="arrow" fill="#e6e6e6">› </tspan>Läuft rund um die Uhr auf Linux-VPS</text>
+      <text class="li" x="530" y="404" style="animation-delay:1.65s"><tspan class="arrow" fill="#e6e6e6">› </tspan>Ein Bot statt zehn verschiedener</text>
+    </g>
+  </g>
+</svg>

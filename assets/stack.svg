@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="80" viewBox="0 0 1000 80">
+  <style>
+    text { font: 600 15px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .track { animation: slide 26s linear infinite; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1673px); } }
+  </style>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset=".08" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset=".92" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <g class="track">
+    <g transform="translate(0,20)"><rect width="84" height="40" rx="20" fill="#111" stroke="#f89820" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f89820"/><text x="34" y="26" fill="#dcdcdc">Java</text></g>
+    <g transform="translate(98,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#5865f2" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5865f2"/><text x="34" y="26" fill="#dcdcdc">JDA</text></g>
+    <g transform="translate(187,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#4fb3e6" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#4fb3e6"/><text x="34" y="26" fill="#dcdcdc">SQLite</text></g>
+    <g transform="translate(304,20)"><rect width="93" height="40" rx="20" fill="#111" stroke="#c71a36" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#c71a36"/><text x="34" y="26" fill="#dcdcdc">Maven</text></g>
+    <g transform="translate(411,20)"><rect width="93" height="40" rx="20" fill="#111" stroke="#fcc624" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#fcc624"/><text x="34" y="26" fill="#dcdcdc">Linux</text></g>
+    <g transform="translate(518,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#e95420" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#e95420"/><text x="34" y="26" fill="#dcdcdc">Ubuntu</text></g>
+    <g transform="translate(635,20)"><rect width="112" height="40" rx="20" fill="#111" stroke="#9a9a9a" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#9a9a9a"/><text x="34" y="26" fill="#dcdcdc">systemd</text></g>
+    <g transform="translate(761,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#f05032" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f05032"/><text x="34" y="26" fill="#dcdcdc">Git</text></g>
+    <g transform="translate(850,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#e6e6e6" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#e6e6e6"/><text x="34" y="26" fill="#dcdcdc">GitHub</text></g>
+    <g transform="translate(967,20)"><rect width="140" height="40" rx="20" fill="#111" stroke="#5391fe" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5391fe"/><text x="34" y="26" fill="#dcdcdc">PowerShell</text></g>
+    <g transform="translate(1121,20)"><rect width="140" height="40" rx="20" fill="#111" stroke="#f7df1e" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f7df1e"/><text x="34" y="26" fill="#dcdcdc">JavaScript</text></g>
+    <g transform="translate(1275,20)"><rect width="112" height="40" rx="20" fill="#111" stroke="#5865f2" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5865f2"/><text x="34" y="26" fill="#dcdcdc">Discord</text></g>
+    <g transform="translate(1401,20)"><rect width="169" height="40" rx="20" fill="#111" stroke="#00e5ff" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#00e5ff"/><text x="34" y="26" fill="#dcdcdc">Components V2</text></g>
+    <g transform="translate(1584,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#7ee787" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#7ee787"/><text x="34" y="26" fill="#dcdcdc">SSH</text></g>
+    <g transform="translate(1673,0)">
+    <g transform="translate(0,20)"><rect width="84" height="40" rx="20" fill="#111" stroke="#f89820" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f89820"/><text x="34" y="26" fill="#dcdcdc">Java</text></g>
+    <g transform="translate(98,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#5865f2" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5865f2"/><text x="34" y="26" fill="#dcdcdc">JDA</text></g>
+    <g transform="translate(187,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#4fb3e6" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#4fb3e6"/><text x="34" y="26" fill="#dcdcdc">SQLite</text></g>
+    <g transform="translate(304,20)"><rect width="93" height="40" rx="20" fill="#111" stroke="#c71a36" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#c71a36"/><text x="34" y="26" fill="#dcdcdc">Maven</text></g>
+    <g transform="translate(411,20)"><rect width="93" height="40" rx="20" fill="#111" stroke="#fcc624" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#fcc624"/><text x="34" y="26" fill="#dcdcdc">Linux</text></g>
+    <g transform="translate(518,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#e95420" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#e95420"/><text x="34" y="26" fill="#dcdcdc">Ubuntu</text></g>
+    <g transform="translate(635,20)"><rect width="112" height="40" rx="20" fill="#111" stroke="#9a9a9a" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#9a9a9a"/><text x="34" y="26" fill="#dcdcdc">systemd</text></g>
+    <g transform="translate(761,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#f05032" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f05032"/><text x="34" y="26" fill="#dcdcdc">Git</text></g>
+    <g transform="translate(850,20)"><rect width="103" height="40" rx="20" fill="#111" stroke="#e6e6e6" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#e6e6e6"/><text x="34" y="26" fill="#dcdcdc">GitHub</text></g>
+    <g transform="translate(967,20)"><rect width="140" height="40" rx="20" fill="#111" stroke="#5391fe" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5391fe"/><text x="34" y="26" fill="#dcdcdc">PowerShell</text></g>
+    <g transform="translate(1121,20)"><rect width="140" height="40" rx="20" fill="#111" stroke="#f7df1e" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#f7df1e"/><text x="34" y="26" fill="#dcdcdc">JavaScript</text></g>
+    <g transform="translate(1275,20)"><rect width="112" height="40" rx="20" fill="#111" stroke="#5865f2" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#5865f2"/><text x="34" y="26" fill="#dcdcdc">Discord</text></g>
+    <g transform="translate(1401,20)"><rect width="169" height="40" rx="20" fill="#111" stroke="#00e5ff" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#00e5ff"/><text x="34" y="26" fill="#dcdcdc">Components V2</text></g>
+    <g transform="translate(1584,20)"><rect width="75" height="40" rx="20" fill="#111" stroke="#7ee787" stroke-opacity=".55"/><circle cx="20" cy="20" r="5" fill="#7ee787"/><text x="34" y="26" fill="#dcdcdc">SSH</text></g>
+    </g>
+  </g>
+  <rect width="1000" height="80" fill="url(#fade)"/>
+</svg>
